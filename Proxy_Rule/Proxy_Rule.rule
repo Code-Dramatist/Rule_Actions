@@ -36362,6 +36362,7 @@ IP-CIDR,96.4.63.99/32,no-resolve
 IP-CIDR,99.81.97.56/32,no-resolve
 IP-CIDR6,2001:67c:4e8::/48,no-resolve
 IP-CIDR6,2001:b28:f23c::/47,no-resolve
+IP-CIDR6,2001:b28:f23d::/48,no-resolve
 IP-CIDR6,2001:b28:f23f::/48,no-resolve
 IP-CIDR6,2607:fb10::/32,no-resolve
 IP-CIDR6,2620:100:3000::/40,no-resolve
